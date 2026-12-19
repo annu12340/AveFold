@@ -1,7 +1,7 @@
 # Implementation tasks
 
 ## Setup
-- [x] Create the three specifications and self-contained entry point. Acceptance: four files, no dependencies.
+- [x] Create the three specifications and local entry point and stylesheet. Acceptance: six files, no dependencies.
 
 ## Markup
 - [x] Add semantic page landmarks, name, role, introduction, three skills and contact. Acceptance: all content is readable without scripts.

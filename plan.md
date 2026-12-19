@@ -1,10 +1,10 @@
 # Project plan
 
 ## Objective and scope
-Create a polished, responsive personal developer profile in a single locally opened HTML file. Show a name, role, introduction and three skills; provide a persistent theme switch and a way to copy the LinkedIn profile link.
+Create a polished, responsive personal developer profile as a locally opened HTML page. Show a name, role, introduction and three skills; provide a persistent theme switch and a way to copy the LinkedIn profile link.
 
 ## Stack and constraints
-HTML5, internal CSS and vanilla JavaScript only. No build step, external fonts, images, packages or network requests. Use public professional details from the LinkedIn profile and matching GitHub profile.
+HTML5, a local CSS stylesheet and a local vanilla JavaScript file only. No build step, external fonts, images, packages or network requests. Use public professional details from the LinkedIn profile and matching GitHub profile.
 
 ## Approach
 1. Define the plan, visual design and acceptance tasks.
