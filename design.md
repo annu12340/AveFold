@@ -1,5 +1,8 @@
 # Portfolio design
 
+## Illustration details
+The career entries share a vertical timeline. The research highlight includes an original circuit illustration with an isometric chip. Certification cards use geometric markers. Decorative illustrations remain hidden from assistive technology.
+
 ## Visual direction
 Fieldnotes uses a spacious profile card on a subtle grid. The dark theme pairs forest surfaces with pale green text and a lime monogram. The light theme uses warm paper and dark green text.
 

@@ -97,6 +97,73 @@
       .entry { grid-template-columns: 1fr; gap: 8px; }
       .more { margin-top: 24px; }
     }
+
+    .entries { position: relative; }
+    .entry { position: relative; padding-left: 62px; }
+    .entry::before {
+      content: "";
+      position: absolute;
+      left: 31px;
+      top: 0;
+      bottom: 0;
+      width: 1px;
+      background: var(--line);
+    }
+    .entry::after {
+      content: "";
+      position: absolute;
+      left: 26px;
+      top: 30px;
+      width: 11px;
+      height: 11px;
+      border-radius: 50%;
+      background: var(--accent);
+      box-shadow: 0 0 0 4px var(--wash);
+    }
+    .research {
+      display: grid;
+      grid-template-columns: 1fr minmax(150px, 220px);
+      align-items: center;
+      gap: 24px;
+      overflow: hidden;
+    }
+    .research-art {
+      aspect-ratio: 1;
+      border-radius: 16px;
+      background: #315c48;
+      color: #d8ed9b;
+      overflow: hidden;
+    }
+    .research-art svg { display: block; width: 100%; height: 100%; }
+    .certs { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+    .certs li { position: relative; padding-top: 54px; }
+    .certs li::before {
+      content: "";
+      position: absolute;
+      top: 16px;
+      left: 20px;
+      width: 25px;
+      height: 25px;
+      background: var(--accent);
+      clip-path: polygon(50% 0, 94% 25%, 94% 75%, 50% 100%, 6% 75%, 6% 25%);
+    }
+    .art { transition: transform .25s ease; }
+    @media (hover: hover) {
+      .art:hover { transform: rotate(-2deg) scale(1.02); }
+      .certs li:hover { border-color: var(--accent); }
+    }
+    @media (max-width: 600px) {
+      .research { grid-template-columns: 1fr; }
+      .research-art { max-width: 180px; }
+      .certs { grid-template-columns: 1fr; }
+      .entry { padding-left: 50px; }
+      .entry::before { left: 23px; }
+      .entry::after { left: 18px; }
+    }
+    @media (prefers-reduced-motion: reduce) {
+      .art { transition: none; }
+      .art:hover { transform: none; }
+    }
   </style>
 </head>
 <body>
@@ -167,9 +234,31 @@
         <p class="eyebrow section-label">Research</p>
         <h2 id="research-title">Conference highlight</h2>
         <article class="research">
+          <div>
           <h3>REMEDI8</h3>
           <p>A declarative, autonomous remediation engine for high-performance AI infrastructure resilience. Presented at the IEEE International Women in Technology Conference in 2025.</p>
           <a href="https://www.linkedin.com/posts/annu-jolly_excited-to-share-that-i-had-the-opportunity-activity-7396897625712566273-wK3u">Read the conference announcement ↗</a>
+          </div>
+          <div class="research-art" aria-hidden="true">
+            <svg viewBox="0 0 200 200" xmlns="http://www.w3.org/2000/svg">
+              <defs>
+                <pattern id="circuit-grid" width="16" height="16" patternUnits="userSpaceOnUse">
+                  <path d="M16 0H0V16" fill="none" stroke="currentColor" stroke-opacity=".16"/>
+                </pattern>
+              </defs>
+              <path d="M0 0h200v200H0z" fill="url(#circuit-grid)"/>
+              <g fill="none" stroke="currentColor" stroke-width="1.5">
+                <path d="M20 101h22l24-18m91 18h23m-80 42v24m-49-40-22 15H16m131-63 23-19h15"/>
+                <ellipse cx="100" cy="110" rx="78" ry="31" transform="rotate(-18 100 110)" stroke-opacity=".55"/>
+              </g>
+              <path d="m50 95 50-29 50 29-50 29z" fill="#d8ed9b"/>
+              <path d="m50 95 50 29v18l-50-29z" fill="#8eaf70"/>
+              <path d="m100 124 50-29v18l-50 29z" fill="#638653"/>
+              <path d="m70 95 30-17 30 17-30 17z" fill="#315c48"/>
+              <path d="m82 95 18-10 18 10-18 10z" fill="#a8d5ad"/>
+              <g fill="currentColor"><circle cx="20" cy="101" r="3"/><circle cx="180" cy="101" r="3"/><circle cx="100" cy="167" r="3"/></g>
+            </svg>
+          </div>
         </article>
       </section>
       <section class="more" aria-labelledby="cert-title">
