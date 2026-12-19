@@ -4,7 +4,7 @@
 The career entries share a vertical timeline. The research highlight includes an original circuit illustration with an isometric chip. Certification cards use geometric markers. Decorative illustrations remain hidden from assistive technology.
 
 ## Visual direction
-Fieldnotes uses a spacious profile card on a subtle grid. The dark theme pairs forest surfaces with pale green text and a lime monogram. The light theme uses warm paper and dark green text.
+Fieldnotes uses a spacious profile card on a subtle grid. The dark theme pairs navy surfaces with pale blue text and an ice blue monogram. The light theme uses warm paper and navy text.
 
 ## Structure
 The masthead contains the Fieldnotes identity and theme toggle. The card places the monogram left of the name, role and introduction. A divided section lists three numbered technical skills. The contact row links to LinkedIn and offers a copy button.
