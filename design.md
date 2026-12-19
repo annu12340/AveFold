@@ -11,3 +11,6 @@ On phones the monogram sits above the introduction and skills stack. The contact
 
 ## Accessibility
 Native buttons support keyboard activation. Focus outlines and copy feedback are visible. Decorative art is hidden from assistive technology. Motion is limited to optional button transitions.
+
+## Extended notes
+Below the profile card, career notes cover NVIDIA, Twitter and Model Engineering College. A conference highlight links to the REMEDI8 announcement. The learning section lists selected certifications and courses from the public profile.

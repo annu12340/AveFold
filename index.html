@@ -77,6 +77,26 @@
     @media (prefers-reduced-motion: no-preference) {
       button { transition: background-color .18s ease; }
     }
+
+    .more { margin-top: 32px; }
+    .section-label { margin-bottom: 8px; }
+    .more h2 { font-size: clamp(1.7rem, 4vw, 2.5rem); margin: 0 0 18px; letter-spacing: -.04em; }
+    .more h3 { font-size: 1.2rem; margin: 0 0 6px; letter-spacing: -.02em; }
+    .more p:not(.eyebrow) { color: var(--muted); line-height: 1.6; margin: 0; }
+    .entries { border: 1px solid var(--line); border-radius: 20px; background: var(--paper); overflow: hidden; }
+    .entry { padding: 24px clamp(24px, 5vw, 48px); display: grid; grid-template-columns: minmax(130px, .65fr) 1.6fr; gap: 18px; }
+    .entry + .entry { border-top: 1px solid var(--line); }
+    .entry-type { color: var(--accent); font: 700 .75rem ui-monospace, monospace; letter-spacing: .08em; text-transform: uppercase; }
+    .research { padding: clamp(24px, 5vw, 48px); border: 1px solid var(--line); border-radius: 20px; background: var(--paper); }
+    .research a { display: inline-block; color: var(--accent); margin-top: 14px; text-underline-offset: 4px; font-weight: 650; }
+    .certs { list-style: none; padding: 0; margin: 0; display: grid; gap: 8px; }
+    .certs li { background: var(--paper); border: 1px solid var(--line); padding: 16px 20px; border-radius: 12px; }
+    .certs span { display: block; color: var(--muted); font-size: .9rem; margin-top: 4px; }
+    .page-end { padding: 32px 0; color: var(--muted); font-size: .85rem; }
+    @media (max-width: 600px) {
+      .entry { grid-template-columns: 1fr; gap: 8px; }
+      .more { margin-top: 24px; }
+    }
   </style>
 </head>
 <body>
@@ -124,7 +144,45 @@
           <p class="feedback" id="feedback" role="status" aria-live="polite"></p>
         </footer>
       </article>
+
+      <section class="more" id="journey" aria-labelledby="journey-title">
+        <p class="eyebrow section-label">Career notes</p>
+        <h2 id="journey-title">Engineering journey</h2>
+        <div class="entries">
+          <article class="entry">
+            <span class="entry-type">Infrastructure</span>
+            <div><h3>NVIDIA</h3><p>AI Infrastructure Engineer working on infrastructure for AI systems.</p></div>
+          </article>
+          <article class="entry">
+            <span class="entry-type">Reliability</span>
+            <div><h3>Twitter</h3><p>Site Reliability Engineer with experience in data platform systems and automation.</p></div>
+          </article>
+          <article class="entry">
+            <span class="entry-type">Education</span>
+            <div><h3>Model Engineering College</h3><p>Computer Science and Engineering, 2018–2022.</p></div>
+          </article>
+        </div>
+      </section>
+      <section class="more" aria-labelledby="research-title">
+        <p class="eyebrow section-label">Research</p>
+        <h2 id="research-title">Conference highlight</h2>
+        <article class="research">
+          <h3>REMEDI8</h3>
+          <p>A declarative, autonomous remediation engine for high-performance AI infrastructure resilience. Presented at the IEEE International Women in Technology Conference in 2025.</p>
+          <a href="https://www.linkedin.com/posts/annu-jolly_excited-to-share-that-i-had-the-opportunity-activity-7396897625712566273-wK3u">Read the conference announcement ↗</a>
+        </article>
+      </section>
+      <section class="more" aria-labelledby="cert-title">
+        <p class="eyebrow section-label">Learning</p>
+        <h2 id="cert-title">Certifications &amp; courses</h2>
+        <ul class="certs">
+          <li><strong>Azure Fundamentals</strong><span>Microsoft · 2021</span></li>
+          <li><strong>Deep Learning Specialization</strong><span>DeepLearning.AI · 2020</span></li>
+          <li><strong>IT Automation with Python</strong><span>Google · 2020</span></li>
+        </ul>
+      </section>
     </main>
+    <footer class="page-end"><a class="email" href="#">Back to top ↑</a></footer>
   </div>
   <script>
     const root = document.documentElement;
