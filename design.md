@@ -1,6 +1,7 @@
 # Portfolio design
 
 ## Interactive Skill Explorer
+Each skill panel includes a custom blue illustration and a short topic label. Python uses a code window, cloud infrastructure uses a layered cloud, and React uses an orbital diagram.
 The technical skills are expandable buttons. Selecting a skill reveals its description and closes the previous panel. Escape closes the active panel and returns focus to its button.
 
 ## Blue lighting and motion
