@@ -62,4 +62,22 @@ document.addEventListener('DOMContentLoaded', () => {
         observer.observe(section);
       });
     }
+
+    const skillTriggers = [...document.querySelectorAll('.skill-trigger')];
+    function setSkill(trigger, open) {
+      trigger.setAttribute('aria-expanded', String(open));
+      document.getElementById(trigger.getAttribute('aria-controls')).hidden = !open;
+    }
+    skillTriggers.forEach(trigger => {
+      trigger.addEventListener('click', () => {
+        const open = trigger.getAttribute('aria-expanded') !== 'true';
+        skillTriggers.forEach(other => setSkill(other, other === trigger && open));
+      });
+      trigger.parentElement.addEventListener('keydown', event => {
+        if (event.key === 'Escape' && trigger.getAttribute('aria-expanded') === 'true') {
+          setSkill(trigger, false);
+          trigger.focus();
+        }
+      });
+    });
 });

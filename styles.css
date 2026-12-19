@@ -184,3 +184,15 @@
       .card, .art svg { transform: none !important; transition: none; }
       .reveal-ready { opacity: 1; transform: none; }
     }
+
+    .skill-help { margin: -6px 0 16px; color: var(--muted); font-size: .9rem; }
+    .skills { align-items: start; }
+    .skills li { display: block; padding: 0; overflow: hidden; }
+    .skills li:has([aria-expanded="true"]) { border-color: var(--accent); box-shadow: 0 4px 18px #438bff20; }
+    .skill-trigger { display: flex; align-items: center; gap: 9px; width: 100%; padding: 14px 12px; border: 0; background: transparent; color: var(--ink); text-align: left; font-weight: 650; }
+    .skill-trigger:hover, .skill-trigger[aria-expanded="true"] { color: var(--accent); }
+    .skill-trigger:focus-visible { outline-offset: -3px; }
+    .expand-mark { margin-left: auto; color: var(--accent); font-size: 1.2rem; line-height: 1; }
+    .skill-trigger[aria-expanded="true"] .expand-mark { transform: rotate(45deg); }
+    .skill-panel { border-top: 1px solid var(--line); padding: 12px; }
+    .skill-panel p { margin: 0; font-size: .9rem; font-weight: 400; line-height: 1.55; color: var(--muted); }

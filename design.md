@@ -1,5 +1,8 @@
 # Portfolio design
 
+## Interactive Skill Explorer
+The technical skills are expandable buttons. Selecting a skill reveals its description and closes the previous panel. Escape closes the active panel and returns focus to its button.
+
 ## Blue lighting and motion
 The monogram uses layered SVG shapes and metallic blue gradients. Slow orbital motion, pointer tilt and section reveals add depth. Skill icons identify the three technical areas. Reduced motion disables the effects.
 
