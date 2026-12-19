@@ -1,5 +1,8 @@
 # Portfolio design
 
+## Blue lighting and motion
+The monogram uses layered SVG shapes and metallic blue gradients. Slow orbital motion, pointer tilt and section reveals add depth. Skill icons identify the three technical areas. Reduced motion disables the effects.
+
 ## Illustration details
 The career entries share a vertical timeline. The research highlight includes an original circuit illustration with an isometric chip. Certification cards use geometric markers. Decorative illustrations remain hidden from assistive technology.
 
